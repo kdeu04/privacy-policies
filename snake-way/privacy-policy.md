@@ -1,8 +1,8 @@
 # Privacy Policy
 
 **Snake Way**  
-**Effective date:** 1/1/2027
-**Last updated:** 1/1/2027
+**Effective date:** 1/1/2027  
+**Last updated:** 1/1/2027  
 
 Snake Way is an Android game published by softech ("softech", "we", "us", or "our"). For purposes of applicable data-protection law, the controller responsible for the processing described in this policy is kabir, R.25 de abril alverca, Lisbon, Portugal. Questions or requests can be sent to **kdeu.softech@gmail.com**.
 
@@ -164,7 +164,7 @@ We may update this policy as the game or legal requirements change. We will post
 For privacy questions or requests:
 
 **Email:** kdeu.softech@gmail.com  
-**Publisher:** kabir
-**Address:** R.25 de abril alverca, Lisbon, Portugal
+**Publisher:** kabir  
+**Address:** R.25 de abril alverca, Lisbon, Portugal  
 
 If you are in the European Economic Area or the United Kingdom, you may also complain to your local data-protection supervisory authority. If you are in Switzerland, you may contact the Swiss Federal Data Protection and Information Commissioner.
